@@ -1,0 +1,218 @@
+/* ======= Styles généraux ======= */
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f4f4f4;
+  color: #333;
+  margin: 0;
+  padding: 0;
+}
+
+/* ======= En-tête ======= */
+header {
+  background-color: #004466;
+  color: white;
+  padding: 1em 2em;
+  text-align: center;
+}
+
+header h1 {
+  margin: 0;
+}
+
+/* ======= Navigation ======= */
+nav ul {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  gap: 1.5em;
+  margin-top: 10px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+/* ======= Contenu principal ======= */
+main {
+  padding: 2em;
+  max-width: 1100px;
+  margin: auto;
+  background-color: white;
+  border-radius: 10px;
+  box-shadow: 0 0 10px #ccc;
+}
+
+/* ======= Titres ======= */
+h2, h3 {
+  color: #006699;
+}
+
+/* ======= Listes ======= */
+ul, ol {
+  margin-left: 20px;
+}
+
+/* ======= Formulaires ======= */
+form {
+  background: #f9f9f9;
+  padding: 2em;
+  margin: 2em auto;
+  border-radius: 8px;
+  box-shadow: 0 0 10px #ccc;
+  max-width: 700px;
+}
+
+form label {
+  display: block;
+  margin-top: 1em;
+  font-weight: bold;
+  color: #004466;
+}
+
+form input[type="text"],
+form input[type="file"],
+form textarea {
+  width: 100%;
+  padding: 0.8em;
+  margin-top: 0.5em;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-size: 1em;
+}
+
+form button {
+  margin-top: 1.5em;
+  padding: 0.7em 2em;
+  background-color: #004466;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  font-size: 1em;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  max-width: 100%;
+  box-sizing: border-box;
+}
+
+form button:hover {
+  background-color: #006699;
+}
+
+/* Titre à l’intérieur d’un formulaire */
+form h2 {
+  color: #004466;
+  font-size: 1.5em;
+  margin-bottom: 1em;
+}
+
+/* ======= Boîtes de navigation et d’actions ======= */
+.box-navigation,
+.box-actions {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 1em;
+  background-color: #f8f9fa;
+  padding: 1em;
+  border-radius: 8px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  margin-bottom: 2em; /* Ajout d’espace entre les boîtes */
+}
+
+.box-actions {
+  margin-top: 2em; /* Espace spécifique si nécessaire */
+}
+
+.box-navigation button,
+.box-actions button {
+  padding: 0.6em 1.2em;
+  background-color: #005580;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  font-size: 1em;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.box-navigation button:hover,
+.box-actions button:hover {
+  background-color: #0077aa;
+}
+
+/* ======= Tableau ======= */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 1rem;
+  background: white;
+  table-layout: fixed;
+  word-wrap: break-word;
+}
+
+th, td {
+  padding: 10px;
+  border: 1px solid #ddd;
+  text-align: left;
+  vertical-align: top;
+}
+
+th {
+  background-color: #eeeeee;
+}
+
+/* ======= Icône œil ======= */
+.eye-icon {
+  cursor: pointer;
+  color: #007bff;
+  font-size: 1.2em;
+}
+
+.eye-icon:hover {
+  color: #0056b3;
+}
+
+/* ======= Boutons liens ======= */
+.btn {
+  display: inline-block;
+  padding: 10px 20px;
+  background-color: #007bff;
+  color: white;
+  text-decoration: none;
+  border-radius: 5px;
+  font-size: 1em;
+  margin: 0.5em 0;
+}
+
+.btn:hover {
+  background-color: #0056b3;
+}
+
+/* ======= Message de succès ======= */
+.message-container {
+  text-align: center;
+  margin-top: 20px;
+}
+
+.success-message {
+  font-size: 1.5em;
+  color: green;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+/* ======= Pied de page ======= */
+footer {
+  text-align: center;
+  padding: 1em;
+  background-color: #2c3e50;
+  color: white;
+  margin-top: 2em;
+}
